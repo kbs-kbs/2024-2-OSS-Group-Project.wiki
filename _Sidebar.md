@@ -12,7 +12,7 @@
 </ul>
 <h1>협업 규칙</h1>
 <ul>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/기여-가이드라인">Skill spec</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/기여-가이드라인">기여 가이드라인</a></li>
 <li><a href="">Skill spec</a></li>
 <li><a href="">Skill spec</a></li>
 </ul>
