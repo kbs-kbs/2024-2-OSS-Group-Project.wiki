@@ -1,4 +1,4 @@
-<h1>📕 프로젝트 개요</h1>
+<h1>🥯 프로젝트 개요</h1>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki">소개</a></li>
 </ul>
