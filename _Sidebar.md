@@ -1,6 +1,6 @@
-<h1>오소소 과제 위키</h1>
+<h1>오소소 공식 문서</h1>
 <ul>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki">홈</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki">소개</a></li>
 </ul>
 <h1>📆 문서화 계획</h1>
 <ul>
