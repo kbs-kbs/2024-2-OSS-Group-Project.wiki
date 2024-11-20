@@ -8,7 +8,7 @@
 <h1>🙋‍♂️ 협업 및 소통</h1>
 <details>
 <summary>
-<h3>🗳️ 풀 리퀘스트</h3>
+<b>🗳️ 풀 리퀘스트</b>
 </summary>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">PR 이력 🔗</a></li>
@@ -16,7 +16,7 @@
 </details>
 <details>
 <summary>
-<h3>🗳️ 논의</h3>
+<b>🗳️ 논의</b>
 </summary>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">241112 주제 선정 🔗</a></li>
