@@ -7,6 +7,14 @@
 </ul>
 <h1>🙋‍♂️ 협업 및 소통</h1>
 <details>
+<details>
+<summary>
+🗳️ 풀 리퀘스트
+</summary>
+<ul>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">PR 로그 🔗</a></li>
+</ul>
+</details>
 <summary>
 🗳️ 논의
 </summary>
@@ -16,9 +24,6 @@
 <li><a href="">Pull requests</a></li>
 </ul>
 </details>
-<summary>
-<a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">🗳️ PR 로그</a>
-</summary>
 <h1>📏 협업 규칙</h1>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/기여-가이드라인">기여 가이드라인</a></li>
