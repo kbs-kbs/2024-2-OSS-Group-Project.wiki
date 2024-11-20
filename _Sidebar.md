@@ -1,8 +1,6 @@
 <h1>프로젝트 소개</h1>
 <ul>
-<li><a href="">배경</a></li>
-<li><a href="">목적</a></li>
-<li><a href="">팀 소개</a></li>
+<li><a href="">홈</a></li>
 </ul>
 <h1>문서화 계획</h1>
 <ul>
