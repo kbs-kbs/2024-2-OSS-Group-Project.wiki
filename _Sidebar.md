@@ -1,4 +1,4 @@
-<a href=""><h1>홈</h1></a>
+<h1><a href="">홈</a></h1>
 <h1>문서화 계획</h1>
 <ul>
 <li><a href="">Skill spec</a></li>
