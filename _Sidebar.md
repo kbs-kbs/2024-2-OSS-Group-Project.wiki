@@ -16,7 +16,9 @@
 <li><a href="">Pull requests</a></li>
 </ul>
 </details>
-<a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">🗳️ PR 로그</a>
+<ul>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">🗳️ PR 로그</a></li>
+</ul>
 <h1>📏 협업 규칙</h1>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/기여-가이드라인">기여 가이드라인</a></li>
