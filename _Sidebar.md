@@ -1,4 +1,4 @@
-<h1>2024-OSS-Group-Project-Wiki</h1>
+<h1>위키</h1>
 <h2>🏠 홈</h2>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki">프로젝트 개요</a></li>
