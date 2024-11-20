@@ -14,7 +14,7 @@
 <b>📥 풀 리퀘스트</b>
 </summary>
 <ul>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">PR 이력 🔗</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/pulls?q=is%3Apr+is%3Aclosed">PR 이력 🔗</a></li>
 </ul>
 </details>
 <details>
