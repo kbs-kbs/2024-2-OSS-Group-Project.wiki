@@ -16,6 +16,7 @@
 </ul>
 </details>
 <details>
+<br>
 <summary>
 <b>🗳️ 논의</b>
 </summary>
