@@ -1,4 +1,4 @@
-<h1><a href="">홈</a></h1>
+<h1><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki">홈</a></h1>
 <h1>문서화 계획</h1>
 <ul>
 <li><a href="">Skill spec</a></li>
