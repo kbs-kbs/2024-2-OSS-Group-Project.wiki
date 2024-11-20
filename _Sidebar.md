@@ -2,15 +2,15 @@
 <ul>
 <li><a href="">배경</a></li>
 <li><a href="">목적</a></li>
-<li><a href="">Skill spec</a></li>
+<li><a href="">팀 소개</a></li>
 </ul>
-<h1>프로젝트 계획</h1>
+<h1>문서화 계획</h1>
 <ul>
 <li><a href="">Skill spec</a></li>
 <li><a href="">Documentation List</a></li>
 <li><a href="">Skill spec</a></li>
 </ul>
-<h1>회의 등 협업 기록</h1>
+<h1>협업 및 소통</h1>
 <ul>
 <li><a href="">Issues</a></li>
 <li><a href="">Pull requests</a></li>
