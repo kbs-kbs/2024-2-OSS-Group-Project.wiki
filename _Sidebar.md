@@ -10,6 +10,7 @@
 <summary>
 <b>🗳️ 풀 리퀘스트</b>
 </summary>
+<br>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">PR 이력 🔗</a></li>
 </ul>
@@ -18,6 +19,7 @@
 <summary>
 <b>🗳️ 논의</b>
 </summary>
+<br>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">241112 주제 선정 🔗</a></li>
 <li><a href="">Issues</a></li>
