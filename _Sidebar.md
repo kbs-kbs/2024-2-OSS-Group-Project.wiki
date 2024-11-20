@@ -1,7 +1,4 @@
-<h1>프로젝트 소개</h1>
-<ul>
-<li><a href="">홈</a></li>
-</ul>
+<a href=""><h1>홈</h1></a>
 <h1>문서화 계획</h1>
 <ul>
 <li><a href="">Skill spec</a></li>
