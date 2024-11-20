@@ -11,9 +11,9 @@
 🗳️ 논의
 </summary>
 <ul>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">주제 선정 🔗</a></li>
 <li><a href="">Issues</a></li>
 <li><a href="">Pull requests</a></li>
-<li><a href="">Skill spec 🔗</a></li>
 </ul>
 </details>
 <h1>📏 협업 규칙</h1>
