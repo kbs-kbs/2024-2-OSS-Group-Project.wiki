@@ -9,7 +9,13 @@
 <li><a href="">Documentation List</a></li>
 <li><a href="">Skill spec</a></li>
 </ul>
-<h2>🙋‍♂️ 협업 및 소통</h2>
+<h2>📏 협업 규칙</h2>
+<ul>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/기여-가이드라인">기여 가이드라인</a></li>
+<li><a href="">이슈 컨벤션</a></li>
+<li><a href="">커밋 컨벤션</a></li>
+</ul>
+<h2>🙋‍♂️ 협업 이력</h2>
 <details>
 <summary>
 <b>📥 풀 리퀘스트</b>
@@ -28,9 +34,3 @@
 <li><a href="">Pull requests</a></li>
 </ul>
 </details>
-<h2>📏 협업 규칙</h2>
-<ul>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/기여-가이드라인">기여 가이드라인</a></li>
-<li><a href="">이슈 컨벤션</a></li>
-<li><a href="">커밋 컨벤션</a></li>
-</ul>
