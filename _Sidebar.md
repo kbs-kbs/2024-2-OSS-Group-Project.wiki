@@ -11,7 +11,7 @@
 🗳️ 논의
 </summary>
 <ul>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">20241112 주제 선정 🔗</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">241112 주제 선정 🔗</a></li>
 <li><a href="">Issues</a></li>
 <li><a href="">Pull requests</a></li>
 </ul>
