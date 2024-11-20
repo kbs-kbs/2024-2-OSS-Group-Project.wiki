@@ -9,11 +9,11 @@
 <ul>
 <li><a href="">Issues</a></li>
 <li><a href="">Pull requests</a></li>
-<li><a href="">Skill spec</a></li>
+<li><a href="">Skill spec 🔗</a></li>
 </ul>
 <h1>📏 협업 규칙</h1>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/기여-가이드라인">기여 가이드라인</a></li>
-<li><a href="">Skill spec</a></li>
-<li><a href="">Skill spec</a></li>
+<li><a href="">이슈 컨벤션</a></li>
+<li><a href="">커밋 컨벤션</a></li>
 </ul>
