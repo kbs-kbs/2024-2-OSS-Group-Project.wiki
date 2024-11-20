@@ -15,8 +15,8 @@
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">PR 이력 🔗</a></li>
 </ul>
 </details>
-<details>
 <br>
+<details>
 <summary>
 <b>🗳️ 논의</b>
 </summary>
