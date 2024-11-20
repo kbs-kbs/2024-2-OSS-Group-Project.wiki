@@ -1,14 +1,15 @@
-<h1>📒 프로젝트 개요</h1>
+<h1>2024-OSS-Group-Project-Wiki</h1>
+<h2>🏠 홈</h2>
 <ul>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki">소개</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki">프로젝트 개요</a></li>
 </ul>
-<h1>📆 문서화 계획</h1>
+<h2>📆 문서화 계획</h2>
 <ul>
 <li><a href="">Skill spec</a></li>
 <li><a href="">Documentation List</a></li>
 <li><a href="">Skill spec</a></li>
 </ul>
-<h1>🙋‍♂️ 협업 및 소통</h1>
+<h2>🙋‍♂️ 협업 및 소통</h2>
 <details>
 <summary>
 <b>📥 풀 리퀘스트</b>
@@ -27,7 +28,7 @@
 <li><a href="">Pull requests</a></li>
 </ul>
 </details>
-<h1>📏 협업 규칙</h1>
+<h2>📏 협업 규칙</h2>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/기여-가이드라인">기여 가이드라인</a></li>
 <li><a href="">이슈 컨벤션</a></li>
