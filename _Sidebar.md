@@ -6,6 +6,11 @@
 <li><a href="">Skill spec</a></li>
 </ul>
 <h1>🙋‍♂️ 협업 및 소통</h1>
+<details>
+<summary>
+🗳️ 논의
+</summary>
+</details>
 <ul>
 <li><a href="">Issues</a></li>
 <li><a href="">Pull requests</a></li>
