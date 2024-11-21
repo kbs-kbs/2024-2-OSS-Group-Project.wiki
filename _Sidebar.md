@@ -11,7 +11,7 @@
 </ul>
 <h2>📏 협업 규칙</h2>
 <ul>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/협업-규칙#기여-파이프라인">기여 가이드라인</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/협업-규칙#기여-파이프라인">기여 파이프라인</a></li>
 <li><a href="">이슈 컨벤션</a></li>
 <li><a href="">풀 리퀘스트 방법</a></li>
 </ul>
