@@ -1,8 +1,5 @@
 <h1>위키</h1>
-<h2>🏠 홈</h2>
-<ul>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki">프로젝트 개요</a></li>
-</ul>
+<h2><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki">🏠 홈</a></h2>
 <h2>📆 프로젝트 계획</h2>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#프로젝트-일정">프로젝트 일정</a></li>
