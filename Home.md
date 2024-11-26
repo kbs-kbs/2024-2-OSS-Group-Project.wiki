@@ -2,7 +2,7 @@
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#프로젝트-일정">프로젝트 일정</a></li>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#문서화-계획">문서화 계획</a></li>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#작업-현황">작업 현황</a></li>
+<li><a href="https://github.com/users/kbs-kbs/projects/1">작업 현황 🔗</a></li>
 </ul>
 <h2>📏 협업 규칙</h2>
 <ul>
