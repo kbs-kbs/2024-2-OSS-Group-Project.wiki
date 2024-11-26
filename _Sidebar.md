@@ -31,7 +31,7 @@
 </summary>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">241112 주제 선정 🔗</a></li>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/2">241112 역할 분담 🔗</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/14">241123 역할 분담 🔗</a></li>
 <li><a href="">Pull requests</a></li>
 </ul>
 </details>
