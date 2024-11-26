@@ -3,11 +3,11 @@
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki">프로젝트 개요</a></li>
 </ul>
-<h2>📆 문서화 계획</h2>
+<h2>📆 프로젝트 계획</h2>
 <ul>
-<li><a href="">Skill spec</a></li>
-<li><a href="">Documentation List</a></li>
-<li><a href="">Skill spec</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#프로젝트-일정">프로젝트 일정</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#문서화-계획">문서화 계획</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#작업-현황">작업 현황</a></li>
 </ul>
 <h2>📏 협업 규칙</h2>
 <ul>
