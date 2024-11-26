@@ -31,3 +31,7 @@
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues/10">241123 역할 분담 🔗</a></li>
 </ul>
 </details>
+<h2> 기타</h2>
+<ul>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/discussions/categories/q-a">Q&A 🔗</a></li>
+</ul>
