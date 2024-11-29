@@ -20,15 +20,10 @@
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/협업-규칙#풀-리퀘스트-방법">풀 리퀘스트 방법</a></li>
 </ul>
 <h2>🤝 협업 이력</h2>
-<details>
-<summary>
-<b>📥 커밋</b>
-</summary>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/commits/main/">커밋 이력 🔗</a></li>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/pulls?q=is%3Apr+is%3Aclosed">PR 이력 🔗</a></li>
 </ul>
-</details>
 <details>
 <summary>
 <b>🗳️ 논의</b>
