@@ -21,8 +21,11 @@
 </ul>
 <h2>🤝 협업 이력</h2>
 <ul>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/commits/main/">커밋 이력 🔗</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/milestones?state=closed">마일스톤 이력 🔗</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/issues?q=is%3Aissue+is%3Aclosed">이슈 이력 🔗</a></li>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/pulls?q=is%3Apr+is%3Aclosed">PR 이력 🔗</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/commits/main/">커밋 이력 🔗</a></li>
+
 </ul>
 <details>
 <summary>
