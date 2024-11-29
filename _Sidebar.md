@@ -1,11 +1,16 @@
-<h1>위키</h1>
+<h1>오소소 위키</h1>
 <h2><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki">🏠 홈</a></h2>
 <h2>📆 프로젝트 계획</h2>
 <ul>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#프로젝트-단기-목표">프로젝트 단기 목표</a></li>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#프로젝트-일정">프로젝트 일정</a></li>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#문서화-명세">문서화 명세</a></li>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#문서화-일정">문서화 일정</a></li>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#작업-현황">작업 현황</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#프로젝트-진척-현황">프로젝트 진척 현황</a></li>
+</ul>
+<h2>📝 문서화 계획</h2>
+<ul>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/문서화-계획#문서화-명세">문서화 명세</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/문서화-계획#문서화-일정">문서화 일정</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/문서화-계획#문서화-현황">문서화 현황</a></li>
 </ul>
 <h2>📏 협업 규칙</h2>
 <ul>
