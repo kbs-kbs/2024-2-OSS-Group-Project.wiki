@@ -39,5 +39,6 @@
 <h2>🎸 기타</h2>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/discussions/categories/q-a">자주 묻는 질문 🔗</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/discussions/categories/q-a">Q&A 🔗</a></li>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/discussions/categories/q-a">위키에 대해 제안하기 🔗</a></li>
 </ul>
