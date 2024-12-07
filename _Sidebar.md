@@ -3,7 +3,7 @@
 <h2>📆 프로젝트 계획</h2>
 <ul>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#프로젝트-단기-목표">프로젝트 단기 목표</a></li>
-<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#프로젝트-추진-일정">프로젝트 추진 일정</a></li>
+<li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#프로젝트-일정">프로젝트 일정</a></li>
 <li><a href="https://github.com/kbs-kbs/2024-OSS-Group-Project/wiki/프로젝트-계획#프로젝트-진척-현황">프로젝트 진척 현황</a></li>
 </ul>
 <h2>📝 문서화 계획</h2>
